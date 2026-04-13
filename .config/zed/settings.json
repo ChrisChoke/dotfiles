@@ -1,0 +1,81 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "git_panel": {
+    "show_count_badge": true,
+    "file_icons": true,
+    "status_style": "icon",
+    "sort_by_path": false,
+    "tree_view": false,
+  },
+  "show_completions_on_input": true,
+  "snippet_sort_order": "top",
+  "show_signature_help_after_edits": true,
+  "auto_signature_help": true,
+  "inlay_hints": {
+    "show_other_hints": true,
+    "show_parameter_hints": true,
+    "show_type_hints": false,
+    "enabled": true,
+  },
+  "format_on_save": "off",
+  "preferred_line_length": 80,
+  "soft_wrap": "none",
+  "wrap_guides": [80, 120],
+  "show_wrap_guides": true,
+  "show_whitespaces": "all",
+  "remove_trailing_whitespace_on_save": true,
+  "file_types": {
+    "Jinja2": ["j2", "jinja", "jinja2"],
+  },
+  "icon_theme": {
+    "mode": "system",
+    "light": "Zed (Default)",
+    "dark": "Zed (Default)",
+  },
+  "telemetry": {
+    "diagnostics": false,
+    "metrics": false,
+  },
+  "session": {
+    "trust_all_worktrees": true,
+  },
+  "base_keymap": "VSCode",
+  "ui_font_size": 16,
+  "buffer_font_size": 15,
+  "theme": {
+    "mode": "system",
+    "light": "One Light",
+    "dark": "One Dark",
+  },
+  "terminal": {
+    "detect_venv": {
+      "on": {
+        "directories": [".venv", "venv"],
+        "activate_script": "default",
+      },
+    },
+  },
+  "languages": {
+    "Python": {
+      "code_actions_on_format": {
+        "source.organizeImports.ruff": true,
+      },
+      "formatter": {
+        "language_server": {
+          "name": "ruff",
+        },
+      },
+    },
+  },
+  "auto_install_extensions": {
+    "html": true,
+    "jinja2": true,
+  },
+}

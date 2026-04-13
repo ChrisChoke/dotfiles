@@ -1,0 +1,26 @@
+{
+  "def": {
+    "prefix": "py-def",
+    "description": "create a function",
+    "body": [
+      "def ${1}(${2}):",
+      "    pass",
+    ],
+  },
+  "for": {
+    "prefix": "py-for",
+    "description": "while Statements",
+    "body": [
+      "for ${1} in ${2}:",
+      "    "
+    ],
+  },
+  "while": {
+    "prefix": "py-while",
+    "description": "while Statements",
+    "body": [
+      "while ${1}:",
+      "    "
+    ],
+  },
+}
