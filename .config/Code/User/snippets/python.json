@@ -1,0 +1,99 @@
+{
+	// Place your snippets for python here. Each snippet is defined under a snippet name and has a prefix, body and 
+	// description. The prefix is what is used to trigger the snippet and the body will be expanded and inserted. Possible variables are:
+	// $1, $2 for tab stops, $0 for the final cursor position, and ${1:label}, ${2:another} for placeholders. Placeholders with the 
+	// same ids are connected.
+	// Example:
+	// "Print to console": {
+	// 	"prefix": "log",
+	// 	"body": [
+	// 		"console.log('$1');",
+	// 		"$2"
+	// 	],
+	// 	"description": "Log output to console"
+	// }
+
+	// COMPREHENSIONS
+
+	"Dictionary Comprehension": {
+		"prefix": "compd",
+		"body": ["{${3:value}: ${4:value} for ${2:value} in ${1:iterable}}$0"],
+		"description": "Dict comprehension"
+	},
+	"Dict comprehension with 'if'": {
+		"prefix": "compdi",
+		"body": ["{${3:KEY_EXPR}: ${4:VAL_EXPR} for ${2:VAR} in ${1:ITERABLE}$ if ${5:VAR_EXPR_IF}}$0"],
+		"description": "Dict comprehension with 'if'"
+	},
+	"Generator comprehension": {
+		"prefix": "compg",
+		"body": ["(${3:VAR_EXPR} for ${2:VAR} in ${1:ITERABLE})$0"],
+		"description": "Generator comprehension"
+	},
+	"Generator comprehension with 'if'": {
+		"prefix": "compgi",
+		"body": ["(${3:VAR_EXPR} for ${2:VAR} in ${1:ITERABLE} if ${4:VAR_EXPR_IF})$0"],
+		"description": "Generator comprehension with 'if'"
+	},
+	"List comprehension": {
+		"prefix": "compl",
+		"body": ["[${3:VAR_EXPR} for ${2:VAR} in ${1:ITERABLE}]$0"],
+		"description": "List comprehension"
+	},
+	"List comprehension with 'if'": {
+		"prefix": "compl",
+		"body": ["[${3:VAR_EXPR} for ${2:VAR} in ${1:ITERABLE} if ${4:VAR_EXPR_IF}]$0"],
+		"description": "List comprehension with 'if'"
+	},
+	"Set comprehension": {
+		"prefix": "comps",
+		"body": ["{${3:VAR_EXPR} for ${2:VAR} in ${1:ITERABLE}}$0"],
+		"description": "Set comprehension"
+	},
+	"Set comprehension with 'if'": {
+		"prefix": "compsi",
+		"body": ["{${3:VAR_EXPR} for ${2:VAR} in ${1:ITERABLE} if ${4:VAR_EXPR_IF}}$0"],
+		"description": "Set comprehension with 'if'"
+	},
+
+	// BASE
+
+	"Iterate (for ... in ...)": {
+		"prefix": "iter",
+		"body": ["for ${2:VAR} in ${1:ITERABLE}:\n\t$0"],
+		"description": "Iterate (for ... in ...)"
+	},
+	"Iterate (for ... in enumerate)": {
+		"prefix": "itere",
+		"body": ["for ${3:INDEX}, ${2:VAR} in enumerate(${1:ITERABLE}):\n\t$0"],
+		"description": "Iterate (for ... in enumerate)"
+	},
+	"if __name__ == '__main__'": {
+		"prefix": "main",
+		"body": ["if __name__ == '__main__':\n\t$0"],
+		"description": "if __name__ == '__main__'"
+	},
+
+	// Class snippets
+
+	"Property getter": {
+		"prefix": "prop",
+		"body": ["@property\ndef ${1:NAME}(self):\n\treturn $0"],
+		"description": "Property getter"
+	},
+	"Property getter/setter": {
+		"prefix": "props",
+		"body": ["@property\ndef ${1:NAME}(self):\n\treturn $0\n\n@${1:NAME}.setter\ndef ${1:NAME}(self, value):\n\tpass"],
+		"description": "Property getter/setter"
+	},
+	"Property getter/setter/deleter": {
+		"prefix": "propsd",
+		"body": ["@property\ndef ${1:NAME}(self):\n\treturn $0\n\n@${1:NAME}.setter\ndef ${1:NAME}(self, value):\n\tpass\n\n@${1:NAME}.deleter\ndef ${1:NAME}(self):\n\tpass"],
+		"description": "Property getter/setter/deleter"
+	},
+	"'super(...)' call": {
+		"prefix": "super",
+		"body": ["super().${1:method}(${2:args})$0"],
+		"description": "'super(...)' call"
+	}
+}
